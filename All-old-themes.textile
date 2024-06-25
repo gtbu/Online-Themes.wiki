@@ -1,0 +1,809 @@
+This is a list of nearly all old themes 
+<div>
+<h4>All Themes</h4>
+
+<table class="bordered full_width">
+	<tbody>
+		<tr>
+			<td><a class="shot" data-cmd="remote" href="https://github.com/gtbu/Online-Themes/364"><img alt="" height="100" src="https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/screenshots/4/364/thumb_bsnav1.jpg" width="100" /></a></td>
+			<td class="nowrap"><b>BSNAV</b><br />
+			<a data-cmd="remote" href="https://github.com/gtbu/Online-Themes/364">Details</a> | <a href="localhost/Admin_Theme_Content?cmd=RemoteInstall&amp;name=BSNAV&amp;type=theme&amp;id=364" title="Jetzt installieren">Jetzt installieren</a></td>
+			<td>0.1</td>
+			<td class="nowrap">290 Downloads<br />
+			<span class="addon_rating" title="0%"><span style="width:0px"></span><span style="background-position:80px -16px;width:80px"></span></span><br />
+			0 ratings</td>
+			<td>Bootstrap 4.5 Theme at the basis of BSNAV - Navigation</td>
+		</tr>
+		<tr>
+			<td><a class="shot" data-cmd="remote" href="https://github.com/gtbu/Online-Themes/348"><img alt="" height="100" src="https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/screenshots/8/348/thumb_screenshot.jpg" width="100" /></a></td>
+			<td class="nowrap"><b>smartstrap4</b><br />
+			<a data-cmd="remote" href="https://github.com/gtbu/Online-Themes/348">Details</a> | <a href="localhost/Admin_Theme_Content?cmd=RemoteInstall&amp;name=smartstrap4&amp;type=theme&amp;id=348" title="Jetzt installieren">Jetzt installieren</a></td>
+			<td>2.0</td>
+			<td class="nowrap">618 Downloads<br />
+			<span class="addon_rating" title="0%"><span style="width:0px"></span><span style="background-position:80px -16px;width:80px"></span></span><br />
+			0 ratings</td>
+			<td>Several Bootstrap 4 templates with smartmenus - bootstrap 4.5</td>
+		</tr>
+		<tr>
+			<td><a class="shot" data-cmd="remote" href="https://github.com/gtbu/Online-Themes/347"><img alt="" height="100" src="https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/screenshots/7/347/thumb_screenshot.png" width="100" /></a></td>
+			<td class="nowrap"><b>MN Business Fixnav</b><br />
+			<a data-cmd="remote" href="https://github.com/gtbu/Online-Themes/347">Details</a> | <a href="localhost/Admin_Theme_Content?cmd=RemoteInstall&amp;name=MN%20Business%20Fixnav&amp;type=theme&amp;id=347" title="Jetzt installieren">Jetzt installieren</a></td>
+			<td>1.2</td>
+			<td class="nowrap">615 Downloads<br />
+			<span class="addon_rating" title="0%"><span style="width:0px"></span><span style="background-position:80px -16px;width:80px"></span></span><br />
+			0 ratings</td>
+			<td>Responsive Bootstrap 3 template with a fixed navigation on the top.</td>
+		</tr>
+		<tr>
+			<td><a class="shot" data-cmd="remote" href="https://github.com/gtbu/Online-Themes/345"><img alt="" height="100" src="https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/screenshots/5/345/thumb_screenshot.png" width="100" /></a></td>
+			<td class="nowrap"><b>smart-multi</b><br />
+			<a data-cmd="remote" href="https://github.com/gtbu/Online-Themes/345">Details</a> | <a href="localhost/Admin_Theme_Content?cmd=RemoteInstall&amp;name=smart-multi&amp;type=theme&amp;id=345" title="Jetzt installieren">Jetzt installieren</a></td>
+			<td>2.0</td>
+			<td class="nowrap">554 Downloads<br />
+			<span class="addon_rating" title="0%"><span style="width:0px"></span><span style="background-position:80px -16px;width:80px"></span></span><br />
+			0 ratings</td>
+			<td>A bootstrap 3.4.1 - template with smartmenus-js and -css</td>
+		</tr>
+		<tr>
+			<td><a class="shot" data-cmd="remote" href="https://github.com/gtbu/Online-Themes/344"><img alt="" height="100" src="https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/screenshots/4/344/thumb_dblue2.jpg" width="100" /></a></td>
+			<td class="nowrap"><b>smartmenus-collection</b><br />
+			<a data-cmd="remote" href="https://github.com/gtbu/Online-Themes/344">Details</a> | <a href="localhost/Admin_Theme_Content?cmd=RemoteInstall&amp;name=smartmenus-collection&amp;type=theme&amp;id=344" title="Jetzt installieren">Jetzt installieren</a></td>
+			<td>0.6</td>
+			<td class="nowrap">341 Downloads<br />
+			<span class="addon_rating" title="0%"><span style="width:0px"></span><span style="background-position:80px -16px;width:80px"></span></span><br />
+			0 ratings</td>
+			<td>Several themes with the smartmenus-js</td>
+		</tr>
+		<tr>
+			<td><a class="shot" data-cmd="remote" href="https://github.com/gtbu/Online-Themes/326"><img alt="" height="100" src="https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/screenshots/6/326/thumb_printscreen.jpg" width="100" /></a></td>
+			<td class="nowrap"><b>B4mb00-Simple</b><br />
+			<a data-cmd="remote" href="https://github.com/gtbu/Online-Themes/326">Details</a> | <a href="localhost/Admin_Theme_Content?cmd=RemoteInstall&amp;name=B4mb00-Simple&amp;type=theme&amp;id=326" title="Jetzt installieren">Jetzt installieren</a></td>
+			<td>1.0</td>
+			<td class="nowrap">1,723 Downloads<br />
+			<span class="addon_rating" title="90%"><span style="width:73px"></span><span style="background-position:7px -16px;width:7px"></span></span><br />
+			1 ratings</td>
+			<td>B4mb00-Simple | Bootstrap 3 - Responsive Theme</td>
+		</tr>
+		<tr>
+			<td><a class="shot" data-cmd="remote" href="https://github.com/gtbu/Online-Themes/324"><img alt="" height="100" src="https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/screenshots/4/324/thumb_desktop_view.jpg" width="100" /></a></td>
+			<td class="nowrap"><b>ThemeGarage-Constellation</b><br />
+			<a data-cmd="remote" href="https://github.com/gtbu/Online-Themes/324">Details</a> | <a href="localhost/Admin_Theme_Content?cmd=RemoteInstall&amp;name=ThemeGarage-Constellation&amp;type=theme&amp;id=324" title="Jetzt installieren">Jetzt installieren</a></td>
+			<td>1.0</td>
+			<td class="nowrap">1,223 Downloads<br />
+			<span class="addon_rating" title="0%"><span style="width:0px"></span><span style="background-position:80px -16px;width:80px"></span></span><br />
+			0 ratings</td>
+			<td>Bootstrap 3 Theme - Responsive Theme with Custom Content (Extra Content)</td>
+		</tr>
+		<tr>
+			<td><a class="shot" data-cmd="remote" href="https://github.com/gtbu/Online-Themes/323"><img alt="" height="100" src="https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/screenshots/3/323/thumb_printscreen.jpg" width="100" /></a></td>
+			<td class="nowrap"><b>ThemeGarage-Parallax</b><br />
+			<a data-cmd="remote" href="https://github.com/gtbu/Online-Themes/323">Details</a> | <a href="localhost/Admin_Theme_Content?cmd=RemoteInstall&amp;name=ThemeGarage-Parallax&amp;type=theme&amp;id=323" title="Jetzt installieren">Jetzt installieren</a></td>
+			<td>1.0</td>
+			<td class="nowrap">1,035 Downloads<br />
+			<span class="addon_rating" title="0%"><span style="width:0px"></span><span style="background-position:80px -16px;width:80px"></span></span><br />
+			0 ratings</td>
+			<td>Bootstrap 3 Theme - Responsive Theme with Custom Content (Extra Content)</td>
+		</tr>
+		<tr>
+			<td><a class="shot" data-cmd="remote" href="https://github.com/gtbu/Online-Themes/322"><img alt="" height="100" src="https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/screenshots/2/322/thumb_printscreen.jpg" width="100" /></a></td>
+			<td class="nowrap"><b>ThemeGarage-Gold</b><br />
+			<a data-cmd="remote" href="https://github.com/gtbu/Online-Themes/322">Details</a> | <a href="localhost/Admin_Theme_Content?cmd=RemoteInstall&amp;name=ThemeGarage-Gold&amp;type=theme&amp;id=322" title="Jetzt installieren">Jetzt installieren</a></td>
+			<td>1.2</td>
+			<td class="nowrap">1,293 Downloads<br />
+			<span class="addon_rating" title="90%"><span style="width:73px"></span><span style="background-position:7px -16px;width:7px"></span></span><br />
+			1 ratings</td>
+			<td>Bootstrap 3 Theme - Responsive Theme with Custom Content (Extra Content)</td>
+		</tr>
+		<tr>
+			<td><a class="shot" data-cmd="remote" href="https://github.com/gtbu/Online-Themes/320"><img alt="" height="100" src="https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/screenshots/0/320/thumb_screenshot_new.jpg" width="100" /></a></td>
+			<td class="nowrap"><b>ThemeGarage-Premium</b><br />
+			<a data-cmd="remote" href="https://github.com/gtbu/Online-Themes/320">Details</a> | <a href="localhost/Admin_Theme_Content?cmd=RemoteInstall&amp;name=ThemeGarage-Premium&amp;type=theme&amp;id=320" title="Jetzt installieren">Jetzt installieren</a></td>
+			<td>1.9</td>
+			<td class="nowrap">5,793 Downloads<br />
+			<span class="addon_rating" title="93%"><span style="width:75px"></span><span style="background-position:5px -16px;width:5px"></span></span><br />
+			4 ratings</td>
+			<td>Bootstrap 3 Theme - Responsive Theme with Fixed Topmenu and Custom Content (Extra Content)</td>
+		</tr>
+		<tr>
+			<td><a class="shot" data-cmd="remote" href="https://github.com/gtbu/Online-Themes/312"><img alt="" height="100" src="https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/screenshots/2/312/thumb_Home - Typesetter CMS.png" width="100" /></a></td>
+			<td class="nowrap"><b>Modern Business</b><br />
+			<a data-cmd="remote" href="https://github.com/gtbu/Online-Themes/312">Details</a> | <a href="localhost/Admin_Theme_Content?cmd=RemoteInstall&amp;name=Modern%20Business&amp;type=theme&amp;id=312" title="Jetzt installieren">Jetzt installieren</a></td>
+			<td>1.1</td>
+			<td class="nowrap">2,730 Downloads<br />
+			<span class="addon_rating" title="92%"><span style="width:74px"></span><span style="background-position:6px -16px;width:6px"></span></span><br />
+			2 ratings</td>
+			<td>A new responsive html5 template</td>
+		</tr>
+		<tr>
+			<td><a class="shot" data-cmd="remote" href="https://github.com/gtbu/Online-Themes/297"><img alt="" height="100" src="https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/screenshots/7/297/thumb_Home_-_polesz.net_-_2015-07-21_11.59.08.png" width="100" /></a></td>
+			<td class="nowrap"><b>Blogstrap</b><br />
+			<a data-cmd="remote" href="https://github.com/gtbu/Online-Themes/297">Details</a> | <a href="localhost/Admin_Theme_Content?cmd=RemoteInstall&amp;name=Blogstrap&amp;type=theme&amp;id=297" title="Jetzt installieren">Jetzt installieren</a></td>
+			<td>1.0</td>
+			<td class="nowrap">1,103 Downloads<br />
+			<span class="addon_rating" title="0%"><span style="width:0px"></span><span style="background-position:80px -16px;width:80px"></span></span><br />
+			0 ratings</td>
+			<td>Bootstrap3 based theme</td>
+		</tr>
+		<tr>
+			<td><a class="shot" data-cmd="remote" href="https://github.com/gtbu/Online-Themes/296"><img alt="" height="100" src="https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/screenshots/6/296/thumb_Home_-_polesz.net_-_2015-07-21_11.28.50.png" width="100" /></a></td>
+			<td class="nowrap"><b>Nedstrap</b><br />
+			<a data-cmd="remote" href="https://github.com/gtbu/Online-Themes/296">Details</a> | <a href="localhost/Admin_Theme_Content?cmd=RemoteInstall&amp;name=Nedstrap&amp;type=theme&amp;id=296" title="Jetzt installieren">Jetzt installieren</a></td>
+			<td>1.0</td>
+			<td class="nowrap">1,568 Downloads<br />
+			<span class="addon_rating" title="0%"><span style="width:0px"></span><span style="background-position:80px -16px;width:80px"></span></span><br />
+			0 ratings</td>
+			<td>Bootstrap3 based theme</td>
+		</tr>
+		<tr>
+			<td><a class="shot" data-cmd="remote" href="https://github.com/gtbu/Online-Themes/288"><img alt="" height="100" src="https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/screenshots/8/288/thumb_blog.JPG" width="100" /></a></td>
+			<td class="nowrap"><b>Lock</b><br />
+			<a data-cmd="remote" href="https://github.com/gtbu/Online-Themes/288">Details</a> | <a href="localhost/Admin_Theme_Content?cmd=RemoteInstall&amp;name=Lock&amp;type=theme&amp;id=288" title="Jetzt installieren">Jetzt installieren</a></td>
+			<td>1.3</td>
+			<td class="nowrap">4,302 Downloads<br />
+			<span class="addon_rating" title="92%"><span style="width:74px"></span><span style="background-position:6px -16px;width:6px"></span></span><br />
+			3 ratings</td>
+			<td>Bootstrap 3 responsive theme with vertical sidebar navigation</td>
+		</tr>
+		<tr>
+			<td><a class="shot" data-cmd="remote" href="https://github.com/gtbu/Online-Themes/282"><img alt="" height="100" src="https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/screenshots/2/282/thumb_1.JPG" width="100" /></a></td>
+			<td class="nowrap"><b>Business Casual</b><br />
+			<a data-cmd="remote" href="https://github.com/gtbu/Online-Themes/282">Details</a> | <a href="localhost/Admin_Theme_Content?cmd=RemoteInstall&amp;name=Business%20Casual&amp;type=theme&amp;id=282" title="Jetzt installieren">Jetzt installieren</a></td>
+			<td>1.1</td>
+			<td class="nowrap">5,197 Downloads<br />
+			<span class="addon_rating" title="91%"><span style="width:73px"></span><span style="background-position:7px -16px;width:7px"></span></span><br />
+			2 ratings</td>
+			<td>Bootstrap 3 responsive theme with Frontpage Slider.</td>
+		</tr>
+		<tr>
+			<td><a class="shot" data-cmd="remote" href="https://github.com/gtbu/Online-Themes/270"><img alt="" height="100" src="https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/screenshots/0/270/thumb_screenshot.png" width="100" /></a></td>
+			<td class="nowrap"><b>Grid Style</b><br />
+			<a data-cmd="remote" href="https://github.com/gtbu/Online-Themes/270">Details</a> | <a href="localhost/Admin_Theme_Content?cmd=RemoteInstall&amp;name=Grid%20Style&amp;type=theme&amp;id=270" title="Jetzt installieren">Jetzt installieren</a></td>
+			<td>1.2</td>
+			<td class="nowrap">1,871 Downloads<br />
+			<span class="addon_rating" title="80%"><span style="width:64px"></span><span style="background-position:16px -16px;width:16px"></span></span><br />
+			1 ratings</td>
+			<td>An Style of CSS3 and Bootstrap</td>
+		</tr>
+		<tr>
+			<td><a class="shot" data-cmd="remote" href="https://github.com/gtbu/Online-Themes/265"><img alt="" height="100" src="https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/screenshots/5/265/thumb_screenshot.png" width="100" /></a></td>
+			<td class="nowrap"><b>Slate</b><br />
+			<a data-cmd="remote" href="https://github.com/gtbu/Online-Themes/265">Details</a> | <a href="localhost/Admin_Theme_Content?cmd=RemoteInstall&amp;name=Slate&amp;type=theme&amp;id=265" title="Jetzt installieren">Jetzt installieren</a></td>
+			<td>1.2</td>
+			<td class="nowrap">4,651 Downloads<br />
+			<span class="addon_rating" title="93%"><span style="width:75px"></span><span style="background-position:5px -16px;width:5px"></span></span><br />
+			4 ratings</td>
+			<td>Responsive Theme using HTML5, CSS3 and Media Queries</td>
+		</tr>
+		<tr>
+			<td><a class="shot" data-cmd="remote" href="https://github.com/gtbu/Online-Themes/264"><img alt="" height="100" src="https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/screenshots/4/264/thumb_screenshot.png" width="100" /></a></td>
+			<td class="nowrap"><b>Farmers Field</b><br />
+			<a data-cmd="remote" href="https://github.com/gtbu/Online-Themes/264">Details</a> | <a href="localhost/Admin_Theme_Content?cmd=RemoteInstall&amp;name=Farmers%20Field&amp;type=theme&amp;id=264" title="Jetzt installieren">Jetzt installieren</a></td>
+			<td>1.0</td>
+			<td class="nowrap">1,057 Downloads<br />
+			<span class="addon_rating" title="0%"><span style="width:0px"></span><span style="background-position:80px -16px;width:80px"></span></span><br />
+			0 ratings</td>
+			<td>A Stage with dimension</td>
+		</tr>
+		<tr>
+			<td><a class="shot" data-cmd="remote" href="https://github.com/gtbu/Online-Themes/263"><img alt="" height="100" src="https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/screenshots/3/263/thumb_screenshot.png" width="100" /></a></td>
+			<td class="nowrap"><b>The Tailor</b><br />
+			<a data-cmd="remote" href="https://github.com/gtbu/Online-Themes/263">Details</a> | <a href="localhost/Admin_Theme_Content?cmd=RemoteInstall&amp;name=The%20Tailor&amp;type=theme&amp;id=263" title="Jetzt installieren">Jetzt installieren</a></td>
+			<td>1.2</td>
+			<td class="nowrap">965 Downloads<br />
+			<span class="addon_rating" title="0%"><span style="width:0px"></span><span style="background-position:80px -16px;width:80px"></span></span><br />
+			0 ratings</td>
+			<td>A DIV - Framed Theme in soft beige</td>
+		</tr>
+		<tr>
+			<td><a class="shot" data-cmd="remote" href="https://github.com/gtbu/Online-Themes/261"><img alt="" height="100" src="https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/screenshots/1/261/thumb_screenshot.png" width="100" /></a></td>
+			<td class="nowrap"><b>Simpliste</b><br />
+			<a data-cmd="remote" href="https://github.com/gtbu/Online-Themes/261">Details</a> | <a href="localhost/Admin_Theme_Content?cmd=RemoteInstall&amp;name=Simpliste&amp;type=theme&amp;id=261" title="Jetzt installieren">Jetzt installieren</a></td>
+		</tr>
+	</tbody>
+</table>
+
+<p>&nbsp;</p>
+
+<table class="bordered full_width">
+	<tbody>
+		<tr>
+			<td><a class="shot" data-cmd="remote" href="https://github.com/gtbu/Online-Themes/256"><img alt="" height="100" src="https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/screenshots/6/256/thumb_thumbnail.png" width="100" /></a></td>
+			<td class="nowrap"><b>Bootswatch United</b><br />
+			<a data-cmd="remote" href="https://github.com/gtbu/Online-Themes/256">Details</a> | <a href="localhost/Admin_Theme_Content?cmd=RemoteInstall&amp;name=Bootswatch%20United&amp;type=theme&amp;id=256" title="Jetzt installieren">Jetzt installieren</a></td>
+			<td>1.0.1</td>
+			<td class="nowrap">2,492 Downloads<br />
+			<span class="addon_rating" title="91%"><span style="width:73px"></span><span style="background-position:7px -16px;width:7px"></span></span><br />
+			3 ratings</td>
+			<td>Ubuntu orange and unique font</td>
+		</tr>
+		<tr>
+			<td><a class="shot" data-cmd="remote" href="https://github.com/gtbu/Online-Themes/255"><img alt="" height="100" src="https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/screenshots/5/255/thumb_thumbnail.png" width="100" /></a></td>
+			<td class="nowrap"><b>Bootswatch Spacelab</b><br />
+			<a data-cmd="remote" href="https://github.com/gtbu/Online-Themes/255">Details</a> | <a href="localhost/Admin_Theme_Content?cmd=RemoteInstall&amp;name=Bootswatch%20Spacelab&amp;type=theme&amp;id=255" title="Jetzt installieren">Jetzt installieren</a></td>
+			<td>1.0.1</td>
+			<td class="nowrap">2,616 Downloads<br />
+			<span class="addon_rating" title="90%"><span style="width:73px"></span><span style="background-position:7px -16px;width:7px"></span></span><br />
+			1 ratings</td>
+			<td>Silvery and sleek</td>
+		</tr>
+		<tr>
+			<td><a class="shot" data-cmd="remote" href="https://github.com/gtbu/Online-Themes/254"><img alt="" height="100" src="https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/screenshots/4/254/thumb_thumbnail.png" width="100" /></a></td>
+			<td class="nowrap"><b>Bootswatch Slate</b><br />
+			<a data-cmd="remote" href="https://github.com/gtbu/Online-Themes/254">Details</a> | <a href="localhost/Admin_Theme_Content?cmd=RemoteInstall&amp;name=Bootswatch%20Slate&amp;type=theme&amp;id=254" title="Jetzt installieren">Jetzt installieren</a></td>
+			<td>1.0.1</td>
+			<td class="nowrap">4,040 Downloads<br />
+			<span class="addon_rating" title="93%"><span style="width:75px"></span><span style="background-position:5px -16px;width:5px"></span></span><br />
+			3 ratings</td>
+			<td>Shades of gunmetal gray</td>
+		</tr>
+		<tr>
+			<td><a class="shot" data-cmd="remote" href="https://github.com/gtbu/Online-Themes/253"><img alt="" height="100" src="https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/screenshots/3/253/thumb_thumbnail.png" width="100" /></a></td>
+			<td class="nowrap"><b>Bootswatch Simplex</b><br />
+			<a data-cmd="remote" href="https://github.com/gtbu/Online-Themes/253">Details</a> | <a href="localhost/Admin_Theme_Content?cmd=RemoteInstall&amp;name=Bootswatch%20Simplex&amp;type=theme&amp;id=253" title="Jetzt installieren">Jetzt installieren</a></td>
+			<td>1.0.1</td>
+			<td class="nowrap">2,256 Downloads<br />
+			<span class="addon_rating" title="80%"><span style="width:64px"></span><span style="background-position:16px -16px;width:16px"></span></span><br />
+			1 ratings</td>
+			<td>Mini and minimalist</td>
+		</tr>
+		<tr>
+			<td><a class="shot" data-cmd="remote" href="https://github.com/gtbu/Online-Themes/252"><img alt="" height="100" src="https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/screenshots/2/252/thumb_thumbnail.png" width="100" /></a></td>
+			<td class="nowrap"><b>Bootswatch Readable</b><br />
+			<a data-cmd="remote" href="https://github.com/gtbu/Online-Themes/252">Details</a> | <a href="localhost/Admin_Theme_Content?cmd=RemoteInstall&amp;name=Bootswatch%20Readable&amp;type=theme&amp;id=252" title="Jetzt installieren">Jetzt installieren</a></td>
+			<td>1.0.1</td>
+			<td class="nowrap">1,718 Downloads<br />
+			<span class="addon_rating" title="0%"><span style="width:0px"></span><span style="background-position:80px -16px;width:80px"></span></span><br />
+			0 ratings</td>
+			<td>Optimized for legibility</td>
+		</tr>
+		<tr>
+			<td><a class="shot" data-cmd="remote" href="https://github.com/gtbu/Online-Themes/251"><img alt="" height="100" src="https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/screenshots/1/251/thumb_thumbnail.png" width="100" /></a></td>
+			<td class="nowrap"><b>Bootswatch Journal</b><br />
+			<a data-cmd="remote" href="https://github.com/gtbu/Online-Themes/251">Details</a> | <a href="localhost/Admin_Theme_Content?cmd=RemoteInstall&amp;name=Bootswatch%20Journal&amp;type=theme&amp;id=251" title="Jetzt installieren">Jetzt installieren</a></td>
+			<td>1.0.1</td>
+			<td class="nowrap">1,629 Downloads<br />
+			<span class="addon_rating" title="0%"><span style="width:0px"></span><span style="background-position:80px -16px;width:80px"></span></span><br />
+			0 ratings</td>
+			<td>Crisp like a new sheet of paper</td>
+		</tr>
+		<tr>
+			<td><a class="shot" data-cmd="remote" href="https://github.com/gtbu/Online-Themes/250"><img alt="" height="100" src="https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/screenshots/0/250/thumb_thumbnail.png" width="100" /></a></td>
+			<td class="nowrap"><b>Bootswatch Cyborg</b><br />
+			<a data-cmd="remote" href="https://github.com/gtbu/Online-Themes/250">Details</a> | <a href="localhost/Admin_Theme_Content?cmd=RemoteInstall&amp;name=Bootswatch%20Cyborg&amp;type=theme&amp;id=250" title="Jetzt installieren">Jetzt installieren</a></td>
+			<td>1.0.1</td>
+			<td class="nowrap">2,058 Downloads<br />
+			<span class="addon_rating" title="92%"><span style="width:74px"></span><span style="background-position:6px -16px;width:6px"></span></span><br />
+			2 ratings</td>
+			<td>Jet black and electric blue</td>
+		</tr>
+		<tr>
+			<td><a class="shot" data-cmd="remote" href="https://github.com/gtbu/Online-Themes/249"><img alt="" height="100" src="https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/screenshots/9/249/thumb_thumbnail.png" width="100" /></a></td>
+			<td class="nowrap"><b>Bootswatch Cosmo</b><br />
+			<a data-cmd="remote" href="https://github.com/gtbu/Online-Themes/249">Details</a> | <a href="localhost/Admin_Theme_Content?cmd=RemoteInstall&amp;name=Bootswatch%20Cosmo&amp;type=theme&amp;id=249" title="Jetzt installieren">Jetzt installieren</a></td>
+			<td>1.0.1</td>
+			<td class="nowrap">1,640 Downloads<br />
+			<span class="addon_rating" title="91%"><span style="width:73px"></span><span style="background-position:7px -16px;width:7px"></span></span><br />
+			1 ratings</td>
+			<td>An ode to Metro</td>
+		</tr>
+		<tr>
+			<td><a class="shot" data-cmd="remote" href="https://github.com/gtbu/Online-Themes/248"><img alt="" height="100" src="https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/screenshots/8/248/thumb_thumbnail.png" width="100" /></a></td>
+			<td class="nowrap"><b>Bootswatch Cerulean</b><br />
+			<a data-cmd="remote" href="https://github.com/gtbu/Online-Themes/248">Details</a> | <a href="localhost/Admin_Theme_Content?cmd=RemoteInstall&amp;name=Bootswatch%20Cerulean&amp;type=theme&amp;id=248" title="Jetzt installieren">Jetzt installieren</a></td>
+			<td>1.0.1</td>
+			<td class="nowrap">1,810 Downloads<br />
+			<span class="addon_rating" title="0%"><span style="width:0px"></span><span style="background-position:80px -16px;width:80px"></span></span><br />
+			0 ratings</td>
+			<td>A calm, blue sky</td>
+		</tr>
+		<tr>
+			<td><a class="shot" data-cmd="remote" href="https://github.com/gtbu/Online-Themes/247"><img alt="" height="100" src="https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/screenshots/7/247/thumb_thumbnail.jpg" width="100" /></a></td>
+			<td class="nowrap"><b>Bootswatch Amelia</b><br />
+			<a data-cmd="remote" href="https://github.com/gtbu/Online-Themes/247">Details</a> | <a href="localhost/Admin_Theme_Content?cmd=RemoteInstall&amp;name=Bootswatch%20Amelia&amp;type=theme&amp;id=247" title="Jetzt installieren">Jetzt installieren</a></td>
+			<td>1.0.1</td>
+			<td class="nowrap">1,687 Downloads<br />
+			<span class="addon_rating" title="0%"><span style="width:0px"></span><span style="background-position:80px -16px;width:80px"></span></span><br />
+			0 ratings</td>
+			<td>Sweet and cheery</td>
+		</tr>
+		<tr>
+			<td><a class="shot" data-cmd="remote" href="https://github.com/gtbu/Online-Themes/245"><img alt="" height="100" src="https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/screenshots/5/245/thumb_thumbnail.png" width="100" /></a></td>
+			<td class="nowrap"><b>Bootswatch Flatly</b><br />
+			<a data-cmd="remote" href="https://github.com/gtbu/Online-Themes/245">Details</a> | <a href="localhost/Admin_Theme_Content?cmd=RemoteInstall&amp;name=Bootswatch%20Flatly&amp;type=theme&amp;id=245" title="Jetzt installieren">Jetzt installieren</a></td>
+			<td>1.0.1</td>
+			<td class="nowrap">5,370 Downloads<br />
+			<span class="addon_rating" title="93%"><span style="width:75px"></span><span style="background-position:5px -16px;width:5px"></span></span><br />
+			7 ratings</td>
+			<td>Flat and modern</td>
+		</tr>
+		<tr>
+			<td><a class="shot" data-cmd="remote" href="https://github.com/gtbu/Online-Themes/240"><img alt="" height="100" src="https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/screenshots/0/240/thumb_light_texture.png" width="100" /></a></td>
+			<td class="nowrap"><b>Light Texture</b><br />
+			<a data-cmd="remote" href="https://github.com/gtbu/Online-Themes/240">Details</a> | <a href="localhost/Admin_Theme_Content?cmd=RemoteInstall&amp;name=Light%20Texture&amp;type=theme&amp;id=240" title="Jetzt installieren">Jetzt installieren</a></td>
+			<td>1.0</td>
+			<td class="nowrap">1,403 Downloads<br />
+			<span class="addon_rating" title="0%"><span style="width:0px"></span><span style="background-position:80px -16px;width:80px"></span></span><br />
+			0 ratings</td>
+			<td>Light Texture</td>
+		</tr>
+		<tr>
+			<td><a class="shot" data-cmd="remote" href="https://github.com/gtbu/Online-Themes/236"><img alt="" height="100" src="https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/screenshots/6/236/thumb_Cobbler-1.jpg" width="100" /></a></td>
+			<td class="nowrap"><b>Cobbler</b><br />
+			<a data-cmd="remote" href="https://github.com/gtbu/Online-Themes/236">Details</a> | <a href="localhost/Admin_Theme_Content?cmd=RemoteInstall&amp;name=Cobbler&amp;type=theme&amp;id=236" title="Jetzt installieren">Jetzt installieren</a></td>
+			<td>0.1</td>
+			<td class="nowrap">1,557 Downloads<br />
+			<span class="addon_rating" title="90%"><span style="width:73px"></span><span style="background-position:7px -16px;width:7px"></span></span><br />
+			1 ratings</td>
+			<td>Tool for customizing Bootstrap themes using LESS</td>
+		</tr>
+		<tr>
+			<td><a class="shot" data-cmd="remote" href="https://github.com/gtbu/Online-Themes/234"><img alt="" height="100" src="https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/screenshots/4/234/thumb_gpEasyBoulangerie.jpg" width="100" /></a></td>
+			<td class="nowrap"><b>eBS - Boulangerie</b><br />
+			<a data-cmd="remote" href="https://github.com/gtbu/Online-Themes/234">Details</a> | <a href="localhost/Admin_Theme_Content?cmd=RemoteInstall&amp;name=eBS%20-%20Boulangerie&amp;type=theme&amp;id=234" title="Jetzt installieren">Jetzt installieren</a></td>
+			<td>2</td>
+			<td class="nowrap">1,566 Downloads<br />
+			<span class="addon_rating" title="75%"><span style="width:61px"></span><span style="background-position:19px -16px;width:19px"></span></span><br />
+			3 ratings</td>
+			<td>Boulangerie Pâtisserie Confiserie</td>
+		</tr>
+		<tr>
+			<td><a class="shot" data-cmd="remote" href="https://github.com/gtbu/Online-Themes/189"><img alt="" height="100" src="https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/screenshots/9/189/thumb_photoprowess.JPG" width="100" /></a></td>
+			<td class="nowrap"><b>PhotoProwess</b><br />
+			<a data-cmd="remote" href="https://github.com/gtbu/Online-Themes/189">Details</a> | <a href="localhost/Admin_Theme_Content?cmd=RemoteInstall&amp;name=PhotoProwess&amp;type=theme&amp;id=189" title="Jetzt installieren">Jetzt installieren</a></td>
+			<td>1.0</td>
+			<td class="nowrap">1,218 Downloads<br />
+			<span class="addon_rating" title="84%"><span style="width:67px"></span><span style="background-position:13px -16px;width:13px"></span></span><br />
+			1 ratings</td>
+			<td>Convertion done for CheesyDoodles of template from OS Templates</td>
+		</tr>
+		<tr>
+			<td><a class="shot" data-cmd="remote" href="https://github.com/gtbu/Online-Themes/185"><img alt="" height="100" src="https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/screenshots/5/185/thumb_AW Cleanx.jpg" width="100" /></a></td>
+			<td class="nowrap"><b>AW Cleanx</b><br />
+			<a data-cmd="remote" href="https://github.com/gtbu/Online-Themes/185">Details</a> | <a href="localhost/Admin_Theme_Content?cmd=RemoteInstall&amp;name=AW%20Cleanx&amp;type=theme&amp;id=185" title="Jetzt installieren">Jetzt installieren</a></td>
+			<td>1.0</td>
+			<td class="nowrap">6,810 Downloads<br />
+			<span class="addon_rating" title="95%"><span style="width:76px"></span><span style="background-position:4px -16px;width:4px"></span></span><br />
+			4 ratings</td>
+			<td>Responsive Clean gp|Easy Theme</td>
+		</tr>
+		<tr>
+			<td><a class="shot" data-cmd="remote" href="https://github.com/gtbu/Online-Themes/181"><img alt="" height="100" src="https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/screenshots/1/181/thumb_Oceania.jpg" width="100" /></a></td>
+			<td class="nowrap"><b>Oceania</b><br />
+			<a data-cmd="remote" href="https://github.com/gtbu/Online-Themes/181">Details</a> | <a href="localhost/Admin_Theme_Content?cmd=RemoteInstall&amp;name=Oceania&amp;type=theme&amp;id=181" title="Jetzt installieren">Jetzt installieren</a></td>
+			<td>1.0</td>
+			<td class="nowrap">2,146 Downloads<br />
+			<span class="addon_rating" title="90%"><span style="width:73px"></span><span style="background-position:7px -16px;width:7px"></span></span><br />
+			1 ratings</td>
+			<td>Blue white open theme with submenu support</td>
+		</tr>
+		<tr>
+			<td><a class="shot" data-cmd="remote" href="https://github.com/gtbu/Online-Themes/180"><img alt="" height="100" src="https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/screenshots/0/180/thumb_locomotive.jpg" width="100" /></a></td>
+			<td class="nowrap"><b>Locomotive</b><br />
+			<a data-cmd="remote" href="https://github.com/gtbu/Online-Themes/180">Details</a> | <a href="localhost/Admin_Theme_Content?cmd=RemoteInstall&amp;name=Locomotive&amp;type=theme&amp;id=180" title="Jetzt installieren">Jetzt installieren</a></td>
+			<td>1.0</td>
+			<td class="nowrap">1,250 Downloads<br />
+			<span class="addon_rating" title="0%"><span style="width:0px"></span><span style="background-position:80px -16px;width:80px"></span></span><br />
+			0 ratings</td>
+			<td>Locomotive based theme, dark colors</td>
+		</tr>
+		<tr>
+			<td><a class="shot" data-cmd="remote" href="https://github.com/gtbu/Online-Themes/179"><img alt="" height="100" src="https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/screenshots/9/179/thumb_butterfly.jpg" width="100" /></a></td>
+			<td class="nowrap"><b>Butterfly</b><br />
+			<a data-cmd="remote" href="https://github.com/gtbu/Online-Themes/179">Details</a> | <a href="localhost/Admin_Theme_Content?cmd=RemoteInstall&amp;name=Butterfly&amp;type=theme&amp;id=179" title="Jetzt installieren">Jetzt installieren</a></td>
+			<td>1.0</td>
+			<td class="nowrap">1,651 Downloads<br />
+			<span class="addon_rating" title="88%"><span style="width:70px"></span><span style="background-position:10px -16px;width:10px"></span></span><br />
+			4 ratings</td>
+			<td>Green Butterfly open layout</td>
+		</tr>
+		<tr>
+			<td><a class="shot" data-cmd="remote" href="https://github.com/gtbu/Online-Themes/178"><img alt="" height="100" src="https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/screenshots/8/178/thumb_extremesurfing.jpg" width="100" /></a></td>
+			<td class="nowrap"><b>Extreme Surfing</b><br />
+			<a data-cmd="remote" href="https://github.com/gtbu/Online-Themes/178">Details</a> | <a href="localhost/Admin_Theme_Content?cmd=RemoteInstall&amp;name=Extreme%20Surfing&amp;type=theme&amp;id=178" title="Jetzt installieren">Jetzt installieren</a></td>
+			<td>1.1</td>
+			<td class="nowrap">2,915 Downloads<br />
+			<span class="addon_rating" title="0%"><span style="width:0px"></span><span style="background-position:80px -16px;width:80px"></span></span><br />
+			0 ratings</td>
+		</tr>
+	</tbody>
+</table>
+
+<p>&nbsp;</p>
+
+<p>&nbsp;</p>
+
+<table class="bordered full_width">
+	<tbody>
+		<tr>
+			<td><a class="shot" data-cmd="remote" href="https://github.com/gtbu/Online-Themes/177"><img alt="" height="100" src="https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/screenshots/7/177/thumb_lettering.jpg" width="100" /></a></td>
+			<td class="nowrap"><b>Lettering</b><br />
+			<a data-cmd="remote" href="https://github.com/gtbu/Online-Themes/177">Details</a> | <a href="localhost/Admin_Theme_Content?cmd=RemoteInstall&amp;name=Lettering&amp;type=theme&amp;id=177" title="Jetzt installieren">Jetzt installieren</a></td>
+			<td>1.0</td>
+			<td class="nowrap">1,372 Downloads<br />
+			<span class="addon_rating" title="0%"><span style="width:0px"></span><span style="background-position:80px -16px;width:80px"></span></span><br />
+			0 ratings</td>
+			<td>Pinkish Side Content Layout theme</td>
+		</tr>
+		<tr>
+			<td><a class="shot" data-cmd="remote" href="https://github.com/gtbu/Online-Themes/176"><img alt="" height="100" src="https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/screenshots/6/176/thumb_rifle.jpg" width="100" /></a></td>
+			<td class="nowrap"><b>Rifle</b><br />
+			<a data-cmd="remote" href="https://github.com/gtbu/Online-Themes/176">Details</a> | <a href="localhost/Admin_Theme_Content?cmd=RemoteInstall&amp;name=Rifle&amp;type=theme&amp;id=176" title="Jetzt installieren">Jetzt installieren</a></td>
+			<td>1.0</td>
+			<td class="nowrap">2,235 Downloads<br />
+			<span class="addon_rating" title="91%"><span style="width:73px"></span><span style="background-position:7px -16px;width:7px"></span></span><br />
+			1 ratings</td>
+			<td>Brown/Wood layout based on Rifle theme</td>
+		</tr>
+		<tr>
+			<td><a class="shot" data-cmd="remote" href="https://github.com/gtbu/Online-Themes/175"><img alt="" height="100" src="https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/screenshots/5/175/thumb_uncover.jpg" width="100" /></a></td>
+			<td class="nowrap"><b>Uncovered</b><br />
+			<a data-cmd="remote" href="https://github.com/gtbu/Online-Themes/175">Details</a> | <a href="localhost/Admin_Theme_Content?cmd=RemoteInstall&amp;name=Uncovered&amp;type=theme&amp;id=175" title="Jetzt installieren">Jetzt installieren</a></td>
+			<td>1.0</td>
+			<td class="nowrap">1,158 Downloads<br />
+			<span class="addon_rating" title="0%"><span style="width:0px"></span><span style="background-position:80px -16px;width:80px"></span></span><br />
+			0 ratings</td>
+			<td>Brown/Yellow oldish theme</td>
+		</tr>
+		<tr>
+			<td><a class="shot" data-cmd="remote" href="https://github.com/gtbu/Online-Themes/174"><img alt="" height="100" src="https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/screenshots/4/174/thumb_grass town.jpg" width="100" /></a></td>
+			<td class="nowrap"><b>Grass Town</b><br />
+			<a data-cmd="remote" href="https://github.com/gtbu/Online-Themes/174">Details</a> | <a href="localhost/Admin_Theme_Content?cmd=RemoteInstall&amp;name=Grass%20Town&amp;type=theme&amp;id=174" title="Jetzt installieren">Jetzt installieren</a></td>
+			<td>1.0</td>
+			<td class="nowrap">1,048 Downloads<br />
+			<span class="addon_rating" title="0%"><span style="width:0px"></span><span style="background-position:80px -16px;width:80px"></span></span><br />
+			0 ratings</td>
+			<td>Green alternative layout, submenu support</td>
+		</tr>
+		<tr>
+			<td><a class="shot" data-cmd="remote" href="https://github.com/gtbu/Online-Themes/173"><img alt="" height="100" src="https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/screenshots/3/173/thumb_simple_corporate.jpg" width="100" /></a></td>
+			<td class="nowrap"><b>Simple Corporate</b><br />
+			<a data-cmd="remote" href="https://github.com/gtbu/Online-Themes/173">Details</a> | <a href="localhost/Admin_Theme_Content?cmd=RemoteInstall&amp;name=Simple%20Corporate&amp;type=theme&amp;id=173" title="Jetzt installieren">Jetzt installieren</a></td>
+			<td>1.0</td>
+			<td class="nowrap">2,203 Downloads<br />
+			<span class="addon_rating" title="0%"><span style="width:0px"></span><span style="background-position:80px -16px;width:80px"></span></span><br />
+			0 ratings</td>
+			<td>Business/Corporate website simple layout</td>
+		</tr>
+		<tr>
+			<td><a class="shot" data-cmd="remote" href="https://github.com/gtbu/Online-Themes/172"><img alt="" height="100" src="https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/screenshots/2/172/thumb_minimal limit.jpg" width="100" /></a></td>
+			<td class="nowrap"><b>Minimum Limit</b><br />
+			<a data-cmd="remote" href="https://github.com/gtbu/Online-Themes/172">Details</a> | <a href="localhost/Admin_Theme_Content?cmd=RemoteInstall&amp;name=Minimum%20Limit&amp;type=theme&amp;id=172" title="Jetzt installieren">Jetzt installieren</a></td>
+			<td>1.1</td>
+			<td class="nowrap">1,546 Downloads<br />
+			<span class="addon_rating" title="91%"><span style="width:73px"></span><span style="background-position:7px -16px;width:7px"></span></span><br />
+			1 ratings</td>
+			<td>Purple calm theme converted from FreecssTemplates</td>
+		</tr>
+		<tr>
+			<td><a class="shot" data-cmd="remote" href="https://github.com/gtbu/Online-Themes/171"><img alt="" height="100" src="https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/screenshots/1/171/thumb_emerald2.jpg" width="100" /></a></td>
+			<td class="nowrap"><b>Emerald 2</b><br />
+			<a data-cmd="remote" href="https://github.com/gtbu/Online-Themes/171">Details</a> | <a href="localhost/Admin_Theme_Content?cmd=RemoteInstall&amp;name=Emerald%202&amp;type=theme&amp;id=171" title="Jetzt installieren">Jetzt installieren</a></td>
+			<td>1.2</td>
+			<td class="nowrap">2,066 Downloads<br />
+			<span class="addon_rating" title="89%"><span style="width:72px"></span><span style="background-position:8px -16px;width:8px"></span></span><br />
+			3 ratings</td>
+			<td>Green/Gray Simple clean layout theme</td>
+		</tr>
+		<tr>
+			<td><a class="shot" data-cmd="remote" href="https://github.com/gtbu/Online-Themes/168"><img alt="" height="100" src="https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/screenshots/8/168/thumb_Typesetter CMS.jpg" width="100" /></a></td>
+			<td class="nowrap"><b>Business Model</b><br />
+			<a data-cmd="remote" href="https://github.com/gtbu/Online-Themes/168">Details</a> | <a href="localhost/Admin_Theme_Content?cmd=RemoteInstall&amp;name=Business%20Model&amp;type=theme&amp;id=168" title="Jetzt installieren">Jetzt installieren</a></td>
+			<td>1.3</td>
+			<td class="nowrap">3,770 Downloads<br />
+			<span class="addon_rating" title="93%"><span style="width:75px"></span><span style="background-position:5px -16px;width:5px"></span></span><br />
+			4 ratings</td>
+			<td>Kind of business model online</td>
+		</tr>
+		<tr>
+			<td><a class="shot" data-cmd="remote" href="https://github.com/gtbu/Online-Themes/167"><img alt="" height="100" src="https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/screenshots/7/167/thumb_PeacefulGarden.jpg" width="100" /></a></td>
+			<td class="nowrap"><b>Peaceful Garden</b><br />
+			<a data-cmd="remote" href="https://github.com/gtbu/Online-Themes/167">Details</a> | <a href="localhost/Admin_Theme_Content?cmd=RemoteInstall&amp;name=Peaceful%20Garden&amp;type=theme&amp;id=167" title="Jetzt installieren">Jetzt installieren</a></td>
+			<td>1.1</td>
+			<td class="nowrap">1,572 Downloads<br />
+			<span class="addon_rating" title="90%"><span style="width:73px"></span><span style="background-position:7px -16px;width:7px"></span></span><br />
+			1 ratings</td>
+			<td>Theme to give free rein to your inspiration</td>
+		</tr>
+		<tr>
+			<td><a class="shot" data-cmd="remote" href="https://github.com/gtbu/Online-Themes/163"><img alt="" height="100" src="https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/screenshots/3/163/thumb_metro01.jpg" width="100" /></a></td>
+			<td class="nowrap"><b>Metro Light</b><br />
+			<a data-cmd="remote" href="https://github.com/gtbu/Online-Themes/163">Details</a> | <a href="localhost/Admin_Theme_Content?cmd=RemoteInstall&amp;name=Metro%20Light&amp;type=theme&amp;id=163" title="Jetzt installieren">Jetzt installieren</a></td>
+			<td>1.2</td>
+			<td class="nowrap">10,236 Downloads<br />
+			<span class="addon_rating" title="95%"><span style="width:76px"></span><span style="background-position:4px -16px;width:4px"></span></span><br />
+			14 ratings</td>
+			<td>Metro Light is a modern, minimalist, and elegant gp|Easy Theme and is held at the Metro style of Windows 8.</td>
+		</tr>
+		<tr>
+			<td><a class="shot" data-cmd="remote" href="https://github.com/gtbu/Online-Themes/161"><img alt="" height="100" src="https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/screenshots/1/161/thumb_threezero.png" width="100" /></a></td>
+			<td class="nowrap"><b>Threezero</b><br />
+			<a data-cmd="remote" href="https://github.com/gtbu/Online-Themes/161">Details</a> | <a href="localhost/Admin_Theme_Content?cmd=RemoteInstall&amp;name=Threezero&amp;type=theme&amp;id=161" title="Jetzt installieren">Jetzt installieren</a></td>
+			<td>1.0</td>
+			<td class="nowrap">1,776 Downloads<br />
+			<span class="addon_rating" title="0%"><span style="width:0px"></span><span style="background-position:80px -16px;width:80px"></span></span><br />
+			0 ratings</td>
+			<td>Dark blue &amp; white business template</td>
+		</tr>
+		<tr>
+			<td><a class="shot" data-cmd="remote" href="https://github.com/gtbu/Online-Themes/157"><img alt="" height="100" src="http://www.typesettercms.com/addons/x_Addons/imgs/screenshot.gif" width="100" /></a></td>
+			<td class="nowrap"><b>Skeleton Theme</b><br />
+			<a data-cmd="remote" href="https://github.com/gtbu/Online-Themes/157">Details</a> | <a href="localhost/Admin_Theme_Content?cmd=RemoteInstall&amp;name=Skeleton%20Theme&amp;type=theme&amp;id=157" title="Jetzt installieren">Jetzt installieren</a></td>
+			<td>1.0</td>
+			<td class="nowrap">5,877 Downloads<br />
+			<span class="addon_rating" title="0%"><span style="width:0px"></span><span style="background-position:80px -16px;width:80px"></span></span><br />
+			0 ratings</td>
+			<td>A bare bones theme to demonstrate the basics of theme creation.</td>
+		</tr>
+		<tr>
+			<td><a class="shot" data-cmd="remote" href="https://github.com/gtbu/Online-Themes/156"><img alt="" height="100" src="https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/screenshots/6/156/thumb_Screenshots.jpg" width="100" /></a></td>
+			<td class="nowrap"><b>Superior TM</b><br />
+			<a data-cmd="remote" href="https://github.com/gtbu/Online-Themes/156">Details</a> | <a href="localhost/Admin_Theme_Content?cmd=RemoteInstall&amp;name=Superior%20TM&amp;type=theme&amp;id=156" title="Jetzt installieren">Jetzt installieren</a></td>
+			<td>2.0</td>
+			<td class="nowrap">5,753 Downloads<br />
+			<span class="addon_rating" title="87%"><span style="width:70px"></span><span style="background-position:10px -16px;width:10px"></span></span><br />
+			10 ratings</td>
+			<td>Frontpage Slider Theme works with Sample Theme Admin Plugin</td>
+		</tr>
+		<tr>
+			<td><a class="shot" data-cmd="remote" href="https://github.com/gtbu/Online-Themes/148"><img alt="" height="100" src="https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/screenshots/8/148/thumb_screenshot.4.png" width="100" /></a></td>
+			<td class="nowrap"><b>Gentlebrezze</b><br />
+			<a data-cmd="remote" href="https://github.com/gtbu/Online-Themes/148">Details</a> | <a href="localhost/Admin_Theme_Content?cmd=RemoteInstall&amp;name=Gentlebrezze&amp;type=theme&amp;id=148" title="Jetzt installieren">Jetzt installieren</a></td>
+			<td>1.6</td>
+			<td class="nowrap">3,117 Downloads<br />
+			<span class="addon_rating" title="92%"><span style="width:74px"></span><span style="background-position:6px -16px;width:6px"></span></span><br />
+			3 ratings</td>
+			<td>a nice modern theme with fixed width</td>
+		</tr>
+		<tr>
+			<td><a class="shot" data-cmd="remote" href="https://github.com/gtbu/Online-Themes/147"><img alt="" height="100" src="https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/screenshots/7/147/thumb_skermskoot.png" width="100" /></a></td>
+			<td class="nowrap"><b>Arc Sin</b><br />
+			<a data-cmd="remote" href="https://github.com/gtbu/Online-Themes/147">Details</a> | <a href="localhost/Admin_Theme_Content?cmd=RemoteInstall&amp;name=Arc%20Sin&amp;type=theme&amp;id=147" title="Jetzt installieren">Jetzt installieren</a></td>
+			<td>1.0</td>
+			<td class="nowrap">1,553 Downloads<br />
+			<span class="addon_rating" title="0%"><span style="width:0px"></span><span style="background-position:80px -16px;width:80px"></span></span><br />
+			0 ratings</td>
+			<td>Black and White theme.</td>
+		</tr>
+		<tr>
+			<td><a class="shot" data-cmd="remote" href="https://github.com/gtbu/Online-Themes/146"><img alt="" height="100" src="https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/screenshots/6/146/thumb_skerskoot.png" width="100" /></a></td>
+			<td class="nowrap"><b>Travel</b><br />
+			<a data-cmd="remote" href="https://github.com/gtbu/Online-Themes/146">Details</a> | <a href="localhost/Admin_Theme_Content?cmd=RemoteInstall&amp;name=Travel&amp;type=theme&amp;id=146" title="Jetzt installieren">Jetzt installieren</a></td>
+			<td>1.0</td>
+			<td class="nowrap">1,798 Downloads<br />
+			<span class="addon_rating" title="91%"><span style="width:73px"></span><span style="background-position:7px -16px;width:7px"></span></span><br />
+			2 ratings</td>
+			<td>Brown/Orange theme with palm trees and island feeling to it</td>
+		</tr>
+		<tr>
+			<td><a class="shot" data-cmd="remote" href="https://github.com/gtbu/Online-Themes/145"><img alt="" height="100" src="https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/screenshots/5/145/thumb_skermskoot.png" width="100" /></a></td>
+			<td class="nowrap"><b>Guitar Hero</b><br />
+			<a data-cmd="remote" href="https://github.com/gtbu/Online-Themes/145">Details</a> | <a href="localhost/Admin_Theme_Content?cmd=RemoteInstall&amp;name=Guitar%20Hero&amp;type=theme&amp;id=145" title="Jetzt installieren">Jetzt installieren</a></td>
+			<td>1.0</td>
+			<td class="nowrap">1,597 Downloads<br />
+			<span class="addon_rating" title="0%"><span style="width:0px"></span><span style="background-position:80px -16px;width:80px"></span></span><br />
+			0 ratings</td>
+			<td>Simple layout dark / green theme with Guitar part of theme</td>
+		</tr>
+		<tr>
+			<td><a class="shot" data-cmd="remote" href="https://github.com/gtbu/Online-Themes/142"><img alt="" height="100" src="https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/screenshots/2/142/thumb_greymoon.png" width="100" /></a></td>
+			<td class="nowrap"><b>Grey Moon</b><br />
+			<a data-cmd="remote" href="https://github.com/gtbu/Online-Themes/142">Details</a> | <a href="localhost/Admin_Theme_Content?cmd=RemoteInstall&amp;name=Grey%20Moon&amp;type=theme&amp;id=142" title="Jetzt installieren">Jetzt installieren</a></td>
+			<td>1.4</td>
+			<td class="nowrap">1,219 Downloads<br />
+			<span class="addon_rating" title="0%"><span style="width:0px"></span><span style="background-position:80px -16px;width:80px"></span></span><br />
+			0 ratings</td>
+			<td>Plain Grey Theme with open layout.</td>
+		</tr>
+		<tr>
+			<td><a class="shot" data-cmd="remote" href="https://github.com/gtbu/Online-Themes/139"><img alt="" height="100" src="https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/screenshots/9/139/thumb_Darkera.jpg" width="100" /></a></td>
+			<td class="nowrap"><b>Darkera</b><br />
+			<a data-cmd="remote" href="https://github.com/gtbu/Online-Themes/139">Details</a> | <a href="localhost/Admin_Theme_Content?cmd=RemoteInstall&amp;name=Darkera&amp;type=theme&amp;id=139" title="Jetzt installieren">Jetzt installieren</a></td>
+			<td>1.0</td>
+			<td class="nowrap">1,612 Downloads<br />
+			<span class="addon_rating" title="0%"><span style="width:0px"></span><span style="background-position:80px -16px;width:80px"></span></span><br />
+			0 ratings</td>
+			<td>Simple theme</td>
+		</tr>
+		<tr>
+			<td><a class="shot" data-cmd="remote" href="https://github.com/gtbu/Online-Themes/138"><img alt="" height="100" src="https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/screenshots/8/138/thumb_Captivegreen.jpg" width="100" /></a></td>
+			<td class="nowrap"><b>Captivegreen</b><br />
+			<a data-cmd="remote" href="https://github.com/gtbu/Online-Themes/138">Details</a> | <a href="localhost/Admin_Theme_Content?cmd=RemoteInstall&amp;name=Captivegreen&amp;type=theme&amp;id=138" title="Jetzt installieren">Jetzt installieren</a></td>
+			<td>1.0</td>
+			<td class="nowrap">2,611 Downloads<br />
+			<span class="addon_rating" title="90%"><span style="width:72px"></span><span style="background-position:8px -16px;width:8px"></span></span><br />
+			1 ratings</td>
+			<td>Simple theme</td>
+		</tr>
+	</tbody>
+</table>
+
+<p>&nbsp;</p>
+
+<p>&nbsp;</p>
+
+<table class="bordered full_width">
+	<tbody>
+		<tr>
+			<td><a class="shot" data-cmd="remote" href="https://github.com/gtbu/Online-Themes/136"><img alt="" height="100" src="https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/screenshots/6/136/thumb_Bigbusiness.jpg" width="100" /></a></td>
+			<td class="nowrap"><b>Bigbusiness</b><br />
+			<a data-cmd="remote" href="https://github.com/gtbu/Online-Themes/136">Details</a> | <a href="localhost/Admin_Theme_Content?cmd=RemoteInstall&amp;name=Bigbusiness&amp;type=theme&amp;id=136" title="Jetzt installieren">Jetzt installieren</a></td>
+			<td>1.1</td>
+			<td class="nowrap">5,618 Downloads<br />
+			<span class="addon_rating" title="93%"><span style="width:75px"></span><span style="background-position:5px -16px;width:5px"></span></span><br />
+			3 ratings</td>
+			<td>Simple theme</td>
+		</tr>
+		<tr>
+			<td><a class="shot" data-cmd="remote" href="https://github.com/gtbu/Online-Themes/130"><img alt="" height="100" src="https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/screenshots/0/130/thumb_h2_home.png" width="100" /></a></td>
+			<td class="nowrap"><b>h5 - html5 template</b><br />
+			<a data-cmd="remote" href="https://github.com/gtbu/Online-Themes/130">Details</a> | <a href="localhost/Admin_Theme_Content?cmd=RemoteInstall&amp;name=h5%20-%20html5%20template&amp;type=theme&amp;id=130" title="Jetzt installieren">Jetzt installieren</a></td>
+			<td>1.2</td>
+			<td class="nowrap">18,256 Downloads<br />
+			<span class="addon_rating" title="97%"><span style="width:78px"></span><span style="background-position:2px -16px;width:2px"></span></span><br />
+			29 ratings</td>
+			<td>Clean html5 powered theme, adaptive layout using media queries and lots of css3 goodness..</td>
+		</tr>
+		<tr>
+			<td><a class="shot" data-cmd="remote" href="https://github.com/gtbu/Online-Themes/117"><img alt="" height="100" src="https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/screenshots/7/117/thumb_sh_alu.png" width="100" /></a></td>
+			<td class="nowrap"><b>Aluminium</b><br />
+			<a data-cmd="remote" href="https://github.com/gtbu/Online-Themes/117">Details</a> | <a href="localhost/Admin_Theme_Content?cmd=RemoteInstall&amp;name=Aluminium&amp;type=theme&amp;id=117" title="Jetzt installieren">Jetzt installieren</a></td>
+			<td>1.1</td>
+			<td class="nowrap">1,710 Downloads<br />
+			<span class="addon_rating" title="0%"><span style="width:0px"></span><span style="background-position:80px -16px;width:80px"></span></span><br />
+			0 ratings</td>
+			<td>Tango Color based theme</td>
+		</tr>
+		<tr>
+			<td><a class="shot" data-cmd="remote" href="https://github.com/gtbu/Online-Themes/115"><img alt="" height="100" src="https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/screenshots/5/115/thumb_dropdown.png" width="100" /></a></td>
+			<td class="nowrap"><b>Cobalt</b><br />
+			<a data-cmd="remote" href="https://github.com/gtbu/Online-Themes/115">Details</a> | <a href="localhost/Admin_Theme_Content?cmd=RemoteInstall&amp;name=Cobalt&amp;type=theme&amp;id=115" title="Jetzt installieren">Jetzt installieren</a></td>
+			<td>1.3</td>
+			<td class="nowrap">8,409 Downloads<br />
+			<span class="addon_rating" title="94%"><span style="width:76px"></span><span style="background-position:4px -16px;width:4px"></span></span><br />
+			9 ratings</td>
+			<td>Cool dark blue(ish) for modern browsers</td>
+		</tr>
+		<tr>
+			<td><a class="shot" data-cmd="remote" href="https://github.com/gtbu/Online-Themes/113"><img alt="" height="100" src="https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/screenshots/3/113/thumb_pic_15.png" width="100" /></a></td>
+			<td class="nowrap"><b>xVegas</b><br />
+			<a data-cmd="remote" href="https://github.com/gtbu/Online-Themes/113">Details</a> | <a href="localhost/Admin_Theme_Content?cmd=RemoteInstall&amp;name=xVegas&amp;type=theme&amp;id=113" title="Jetzt installieren">Jetzt installieren</a></td>
+			<td>1.0</td>
+			<td class="nowrap">2,019 Downloads<br />
+			<span class="addon_rating" title="0%"><span style="width:0px"></span><span style="background-position:80px -16px;width:80px"></span></span><br />
+			0 ratings</td>
+			<td>Simple theme.</td>
+		</tr>
+		<tr>
+			<td><a class="shot" data-cmd="remote" href="https://github.com/gtbu/Online-Themes/108"><img alt="" height="100" src="https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/screenshots/8/108/thumb_free-gpeasy014.jpg" width="100" /></a></td>
+			<td class="nowrap"><b>Conceptnova</b><br />
+			<a data-cmd="remote" href="https://github.com/gtbu/Online-Themes/108">Details</a> | <a href="localhost/Admin_Theme_Content?cmd=RemoteInstall&amp;name=Conceptnova&amp;type=theme&amp;id=108" title="Jetzt installieren">Jetzt installieren</a></td>
+			<td>1.2</td>
+			<td class="nowrap">5,159 Downloads<br />
+			<span class="addon_rating" title="92%"><span style="width:74px"></span><span style="background-position:6px -16px;width:6px"></span></span><br />
+			7 ratings</td>
+			<td>Simple theme.</td>
+		</tr>
+		<tr>
+			<td><a class="shot" data-cmd="remote" href="https://github.com/gtbu/Online-Themes/91"><img alt="" height="100" src="https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/screenshots/1/91/thumb_blackpiano.png" width="100" /></a></td>
+			<td class="nowrap"><b>BlackPiano</b><br />
+			<a data-cmd="remote" href="https://github.com/gtbu/Online-Themes/91">Details</a> | <a href="localhost/Admin_Theme_Content?cmd=RemoteInstall&amp;name=BlackPiano&amp;type=theme&amp;id=91" title="Jetzt installieren">Jetzt installieren</a></td>
+			<td>1.1</td>
+			<td class="nowrap">3,825 Downloads<br />
+			<span class="addon_rating" title="91%"><span style="width:73px"></span><span style="background-position:7px -16px;width:7px"></span></span><br />
+			10 ratings</td>
+			<td>BlackPiano Theme. Converted from Drupal Theme</td>
+		</tr>
+		<tr>
+			<td><a class="shot" data-cmd="remote" href="https://github.com/gtbu/Online-Themes/90"><img alt="" height="100" src="https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/screenshots/0/90/thumb_Screenshot-1.png" width="100" /></a></td>
+			<td class="nowrap"><b>Two Point 0</b><br />
+			<a data-cmd="remote" href="https://github.com/gtbu/Online-Themes/90">Details</a> | <a href="localhost/Admin_Theme_Content?cmd=RemoteInstall&amp;name=Two%20Point%200&amp;type=theme&amp;id=90" title="Jetzt installieren">Jetzt installieren</a></td>
+			<td>1.0</td>
+			<td class="nowrap">2,229 Downloads<br />
+			<span class="addon_rating" title="0%"><span style="width:0px"></span><span style="background-position:80px -16px;width:80px"></span></span><br />
+			0 ratings</td>
+			<td>The theme used for gpEasy.com beginning with version 2.0</td>
+		</tr>
+		<tr>
+			<td><a class="shot" data-cmd="remote" href="https://github.com/gtbu/Online-Themes/89"><img alt="" height="100" src="https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/screenshots/9/89/thumb_Képernyőkép.png" width="100" /></a></td>
+			<td class="nowrap"><b>Sunset</b><br />
+			<a data-cmd="remote" href="https://github.com/gtbu/Online-Themes/89">Details</a> | <a href="localhost/Admin_Theme_Content?cmd=RemoteInstall&amp;name=Sunset&amp;type=theme&amp;id=89" title="Jetzt installieren">Jetzt installieren</a></td>
+			<td>1.0</td>
+			<td class="nowrap">3,096 Downloads<br />
+			<span class="addon_rating" title="82%"><span style="width:66px"></span><span style="background-position:14px -16px;width:14px"></span></span><br />
+			2 ratings</td>
+			<td>Very nice 2col theme from Hungary</td>
+		</tr>
+		<tr>
+			<td><a class="shot" data-cmd="remote" href="https://github.com/gtbu/Online-Themes/84"><img alt="" height="100" src="https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/screenshots/4/84/thumb_snapshot.jpg" width="100" /></a></td>
+			<td class="nowrap"><b>Easy2</b><br />
+			<a data-cmd="remote" href="https://github.com/gtbu/Online-Themes/84">Details</a> | <a href="localhost/Admin_Theme_Content?cmd=RemoteInstall&amp;name=Easy2&amp;type=theme&amp;id=84" title="Jetzt installieren">Jetzt installieren</a></td>
+			<td>1.0</td>
+			<td class="nowrap">8,544 Downloads<br />
+			<span class="addon_rating" title="96%"><span style="width:77px"></span><span style="background-position:3px -16px;width:3px"></span></span><br />
+			11 ratings</td>
+			<td>Theme with a easy to use banner-rotator</td>
+		</tr>
+		<tr>
+			<td><a class="shot" data-cmd="remote" href="https://github.com/gtbu/Online-Themes/81"><img alt="" height="100" src="https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/screenshots/1/81/thumb_eve1.png" width="100" /></a></td>
+			<td class="nowrap"><b>Eve</b><br />
+			<a data-cmd="remote" href="https://github.com/gtbu/Online-Themes/81">Details</a> | <a href="localhost/Admin_Theme_Content?cmd=RemoteInstall&amp;name=Eve&amp;type=theme&amp;id=81" title="Jetzt installieren">Jetzt installieren</a></td>
+			<td>1.2</td>
+			<td class="nowrap">5,134 Downloads<br />
+			<span class="addon_rating" title="92%"><span style="width:74px"></span><span style="background-position:6px -16px;width:6px"></span></span><br />
+			3 ratings</td>
+			<td>Slick, minimal and clean corporate theme</td>
+		</tr>
+		<tr>
+			<td><a class="shot" data-cmd="remote" href="https://github.com/gtbu/Online-Themes/79"><img alt="" height="100" src="https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/screenshots/9/79/thumb_free-gpeasy012.jpg" width="100" /></a></td>
+			<td class="nowrap"><b>Seasons</b><br />
+			<a data-cmd="remote" href="https://github.com/gtbu/Online-Themes/79">Details</a> | <a href="localhost/Admin_Theme_Content?cmd=RemoteInstall&amp;name=Seasons&amp;type=theme&amp;id=79" title="Jetzt installieren">Jetzt installieren</a></td>
+			<td>1.7.1</td>
+			<td class="nowrap">9,716 Downloads<br />
+			<span class="addon_rating" title="93%"><span style="width:75px"></span><span style="background-position:5px -16px;width:5px"></span></span><br />
+			10 ratings</td>
+			<td>Free templates for gpEasy</td>
+		</tr>
+		<tr>
+			<td><a class="shot" data-cmd="remote" href="https://github.com/gtbu/Online-Themes/45"><img alt="" height="100" src="https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/screenshots/5/45/thumb_blue_sky_full.png" width="100" /></a></td>
+			<td class="nowrap"><b>Blue Sky</b><br />
+			<a data-cmd="remote" href="https://github.com/gtbu/Online-Themes/45">Details</a> | <a href="localhost/Admin_Theme_Content?cmd=RemoteInstall&amp;name=Blue%20Sky&amp;type=theme&amp;id=45" title="Jetzt installieren">Jetzt installieren</a></td>
+			<td>1.1</td>
+			<td class="nowrap">5,105 Downloads<br />
+			<span class="addon_rating" title="93%"><span style="width:75px"></span><span style="background-position:5px -16px;width:5px"></span></span><br />
+			4 ratings</td>
+			<td>A modern, light-blue colored theme for gpEasy.</td>
+		</tr>
+		<tr>
+			<td><a class="shot" data-cmd="remote" href="https://github.com/gtbu/Online-Themes/29"><img alt="" height="100" src="https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/screenshots/9/29/thumb_Fbook_v2_blue.png" width="100" /></a></td>
+			<td class="nowrap"><b>Fbook 2.0</b><br />
+			<a data-cmd="remote" href="https://github.com/gtbu/Online-Themes/29">Details</a> | <a href="localhost/Admin_Theme_Content?cmd=RemoteInstall&amp;name=Fbook%202.0&amp;type=theme&amp;id=29" title="Jetzt installieren">Jetzt installieren</a></td>
+			<td>2.0</td>
+			<td class="nowrap">8,570 Downloads<br />
+			<span class="addon_rating" title="92%"><span style="width:74px"></span><span style="background-position:6px -16px;width:6px"></span></span><br />
+			27 ratings</td>
+			<td>Facebook inspired theme</td>
+		</tr>
+		<tr>
+			<td><a class="shot" data-cmd="remote" href="https://github.com/gtbu/Online-Themes/26"><img alt="" height="100" src="https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/screenshots/6/26/thumb_screen.png" width="100" /></a></td>
+			<td class="nowrap"><b>Stout</b><br />
+			<a data-cmd="remote" href="https://github.com/gtbu/Online-Themes/26">Details</a> | <a href="localhost/Admin_Theme_Content?cmd=RemoteInstall&amp;name=Stout&amp;type=theme&amp;id=26" title="Jetzt installieren">Jetzt installieren</a></td>
+			<td>1.0</td>
+			<td class="nowrap">3,847 Downloads<br />
+			<span class="addon_rating" title="83%"><span style="width:67px"></span><span style="background-position:13px -16px;width:13px"></span></span><br />
+			3 ratings</td>
+			<td>Dark and creamy colored theme.</td>
+		</tr>
+		<tr>
+			<td><a class="shot" data-cmd="remote" href="https://github.com/gtbu/Online-Themes/25"><img alt="" height="100" src="https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/screenshots/5/25/thumb_Simplicity1_5_Orange.jpg" width="100" /></a></td>
+			<td class="nowrap"><b>Simplicity</b><br />
+			<a data-cmd="remote" href="https://github.com/gtbu/Online-Themes/25">Details</a> | <a href="localhost/Admin_Theme_Content?cmd=RemoteInstall&amp;name=Simplicity&amp;type=theme&amp;id=25" title="Jetzt installieren">Jetzt installieren</a></td>
+			<td>1.6</td>
+			<td class="nowrap">12,620 Downloads<br />
+			<span class="addon_rating" title="93%"><span style="width:75px"></span><span style="background-position:5px -16px;width:5px"></span></span><br />
+			18 ratings</td>
+			<td>Simple corporative lightgrey with two color options</td>
+		</tr>
+		<tr>
+			<td><a class="shot" data-cmd="remote" href="https://github.com/gtbu/Online-Themes/19"><img alt="" height="100" src="https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/screenshots/9/19/thumb_6965.png" width="100" /></a></td>
+			<td class="nowrap"><b>Green And Plain</b><br />
+			<a data-cmd="remote" href="https://github.com/gtbu/Online-Themes/19">Details</a> | <a href="localhost/Admin_Theme_Content?cmd=RemoteInstall&amp;name=Green%20And%20Plain&amp;type=theme&amp;id=19" title="Jetzt installieren">Jetzt installieren</a></td>
+			<td>1.2</td>
+			<td class="nowrap">8,515 Downloads<br />
+			<span class="addon_rating" title="88%"><span style="width:71px"></span><span style="background-position:9px -16px;width:9px"></span></span><br />
+			6 ratings</td>
+			<td>A free template from Free CSS Templates released under a Creative Commons Attribution 2.5 License.</td>
+		</tr>
+		<tr>
+			<td><a class="shot" data-cmd="remote" href="https://github.com/gtbu/Online-Themes/18"><img alt="" height="100" src="https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/screenshots/8/18/thumb_Green.png" width="100" /></a></td>
+			<td class="nowrap"><b>Simple Black Frame</b><br />
+			<a data-cmd="remote" href="https://github.com/gtbu/Online-Themes/18">Details</a> | <a href="localhost/Admin_Theme_Content?cmd=RemoteInstall&amp;name=Simple%20Black%20Frame&amp;type=theme&amp;id=18" title="Jetzt installieren">Jetzt installieren</a></td>
+			<td>1.2</td>
+			<td class="nowrap">2,750 Downloads<br />
+			<span class="addon_rating" title="0%"><span style="width:0px"></span><span style="background-position:80px -16px;width:80px"></span></span><br />
+			0 ratings</td>
+			<td>A simple theme with a black border.</td>
+		</tr>
+	</tbody>
+</table>
+</div>
+
